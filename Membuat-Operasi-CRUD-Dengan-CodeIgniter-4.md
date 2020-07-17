@@ -55,5 +55,54 @@ seperti kode berikut ini.
 
 7. Membuat fungsi tambah data di controller user
 
+Masuk ke dalam controller User kemudian tambahkan fungsi berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/87803815-3c846c00-c87d-11ea-864f-ccf64f0fa05b.png)
+
+8. Membuat fungsi delete
+
+Kemudian kita buat fungsi delete untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan ke method delete ini.
+
+![image](https://user-images.githubusercontent.com/62321290/87804019-781f3600-c87d-11ea-8b53-3525c8ad278a.png)
+
+9. Membuat fungsi edit dan update data
+
+Kemudian kita buat fungsi lagi di dalam controller user untuk edit dan hapus data, tambahkan kode berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/87804165-adc41f00-c87d-11ea-994e-9f09c6494c7d.png)
+
+10. Hasil
+
+Berikut tampilan atau hasil akhir dari kodingan diatas.
+
+Login terlebih dahulu:
+
+![image](https://user-images.githubusercontent.com/62321290/87804303-dba96380-c87d-11ea-8ac6-4c48ee478ab5.png)
+
+Tampilan halaman user ketika berhasil login dan menampilkan data user:
+
+![image](https://user-images.githubusercontent.com/62321290/87804352-f2e85100-c87d-11ea-9b87-0b2a9d5972de.png)
+
+Ketika tombol tambah data di klik, akan mengarah ke halaman untuk menambah data user:
+
+![image](https://user-images.githubusercontent.com/62321290/87804418-0bf10200-c87e-11ea-957c-757219417ce3.png)
+![image](https://user-images.githubusercontent.com/62321290/87804526-32af3880-c87e-11ea-9e5a-ccc26d21f788.png)
+
+Kembali ke halaman user setelah tombol save di klik dan menampilkan data termasuk yang sudah ditambahkan:
+
+![image](https://user-images.githubusercontent.com/62321290/87804623-55415180-c87e-11ea-9684-8f9483d3825e.png)
+
+Menampilkan dialog konfirmasi ketika tombol delete di klik untuk menghapus data:
+
+![image](https://user-images.githubusercontent.com/62321290/87804733-7e61e200-c87e-11ea-90e1-1638b127be30.png)
+
+Menampilkan halaman edit data ketika tombol edit di klik dan melakukan edit data pada form:
+
+![image](https://user-images.githubusercontent.com/62321290/87804818-9afe1a00-c87e-11ea-94d3-243610afe922.png)
+
+Selesai.
+
+
+
 
 
