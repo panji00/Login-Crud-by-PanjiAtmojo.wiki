@@ -44,11 +44,16 @@ Sama seperti sebelumnya kita buat file di dalam folder Views untuk menampilkan v
 
 Pada atribut action="/user/updateData" method="POST" pada formnya yang mengarah ke controller user dan fungsi updateData yang akan kita buat, lalu untuk mengirim data kembali kita menggunakan method POST.
 
-Membuat fungsi untuk menambah data pada model, menghapus data pada model, update data pada model, 
+6. Membuat fungsi untuk menambah data pada model, menghapus data pada model, update data pada model, 
 
 Kemudian kita buka M_user, kemudian disini kita akan membuat fungsi saveUser untuk menyimpan data user. 
 Tambahkan fungsi untuk menghapus data yaitu deleteUser,
 dan Kemudian tambahkan fungsi untuk melakukan update data yaitu updateUser
 seperti kode berikut ini.
+
+![image](https://user-images.githubusercontent.com/62321290/87803369-90db1c00-c87c-11ea-806f-6605f6f94d8a.png)
+
+7. Membuat fungsi tambah data di controller user
+
 
 
